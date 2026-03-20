@@ -1,20 +1,64 @@
-# IoT-Air-Quality-Monitor-esp32 🛜
-ESP32-based IoT air quality monitoring system includes a real-time alert mechanism that instantly notifies users when environmental conditions become unsafe. The system continuously collects data from MQ135 (CO₂), MQ7 (CO), DHT22/11, and the GP2Y1010 PM2.5 dust sensor, and transmits this data to a cloud dashboard for live monitoring.
+<h1 align="center"> IoT Air Quality Monitor (ESP32)</h1>
+<p align="center">
+  Real-Time Smart Environmental Monitoring System with Alerts 🚨
+</p>
 
-# Real-Time Email Alert System 📧
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-IoT-blue" />
+  <img src="https://img.shields.io/badge/Sensors-MQ135%20MQ7%20DHT22-green" />
+  <img src="https://img.shields.io/badge/Cloud-Live%20Monitoring-orange" />
+  <img src="https://img.shields.io/badge/Alerts-Email-red" />
+</p>
 
-The ESP32-based IoT air quality monitoring system includes a real-time alert mechanism that instantly notifies users when environmental conditions become unsafe. The system continuously collects data from MQ135 (CO₂), MQ7 (CO), DHT22 (temperature and humidity), and the GP2Y1010 PM2.5 dust sensor, and transmits this data to a cloud dashboard for live monitoring.
+---
 
-Whenever any parameter crosses predefined safety thresholds, an automatic alert is triggered immediately. The cloud platform processes the incoming sensor data and sends an email notification in real time to the registered user. This ensures that hazardous conditions are detected and communicated without delay, enabling quick action and preventive safety measures.
+## Overview
+This project is an **ESP32-based IoT air quality monitoring system** that detects harmful environmental conditions and sends real-time alerts.
 
-# Real-time alert triggers include:
+---
+## Proposed 
+Solution This system uses a combination of gas sensors, environmental sensors, and IoT connectivity to continuously monitor air quality.When any parameter crosses predefined safety thresholds, the system automatically triggers an instant alert notification, ensuring user safety and awareness.
 
-- High CO₂ levels indicating poor indoor ventilation
+---
+## Features
+- Temperature & Humidity Monitoring (DHT22)
+- Air Quality Detection (MQ135, MQ7)
+- PM2.5 Dust Sensor (GP2Y1010)
+- Cloud Dashboard Integration
+- Real-time Email Alerts
 
-- Elevated CO concentration indicating toxic gas presence
+---
 
-- Increased PM2.5 levels affecting air quality and respiratory health
+## Tech Stack
+- ESP32
+- Arduino IDE
+- IoT Cloud
+- Sensors: MQ135, MQ7, DHT22, GP2Y1010
 
-- Extreme temperature or humidity conditions impacting comfort and safety
+---
 
-This real-time alert capability transforms the system from a passive monitoring device into an active environmental safety solution. It is suitable for smart homes, industrial safety systems, laboratories, classrooms, and indoor pollution monitoring applications where immediate response is critical.
+## Hardware Used
+- ESP32 Board
+- MQ135 Gas Sensor
+- MQ7 CO Sensor
+- DHT22 Sensor
+- GP2Y1010 Dust Sensor
+
+---
+
+## Working Flow
+1. Sensors collect environmental data  
+2. ESP32 processes data  
+3. Data sent to cloud dashboard  
+4. If unsafe → Email alert triggered 
+
+---
+## Applications
+- Smart Homes
+- Industrial Safety Monitoring
+- Smart Campus Systems
+-  Healthcare & Air Quality Control
+- Urban Pollution Monitorin
+  
+---
+
