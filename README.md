@@ -1,7 +1,7 @@
 <h1 align="center">🌫️ IoT Air Quality Monitor (ESP32)</h1>
  
 <p align="center">
-  Real-time smart environmental monitoring system with instant email alerts 🚨
+  Real-time smart environmental monitoring system with instant email alerts 
 </p>
  
 <p align="center">
@@ -15,7 +15,7 @@
  
 ---
  
-## 📑 Table of Contents
+##  Table of Contents
  
 - [Overview](#-overview)
 - [Problem Statement](#-problem-statement)
@@ -36,25 +36,25 @@
  
 ---
  
-## 📖 Overview
+##  Overview
  
 This project is an **ESP32-based IoT air quality monitoring system** that continuously measures temperature, humidity, harmful gases, and airborne dust. Readings are pushed to a cloud dashboard for live viewing, and an **email alert is triggered automatically** whenever any parameter crosses a predefined safety threshold.
  
 ---
  
-## ❗ Problem Statement
+##  Problem Statement
  
 Poor indoor and outdoor air quality is a growing health and safety concern. Harmful gases such as carbon monoxide (CO), volatile compounds, and fine particulate matter (PM2.5) are often invisible and odorless, so people are exposed without realizing it. Manual or periodic measurement is not enough to catch sudden spikes.
  
 ---
  
-## 💡 Proposed Solution
+##  Proposed Solution
  
 The system combines gas sensors, environmental sensors, and IoT connectivity to **monitor air quality 24/7**. When any measured value exceeds its safety limit, the ESP32 immediately sends an alert notification, helping users take action before conditions become dangerous.
  
 ---
  
-## ✨ Features
+##  Features
  
 - 🌡️ **Temperature & humidity monitoring** using DHT22
 - 🧪 **Air quality detection** using MQ135 (general air pollutants) and MQ7 (carbon monoxide)
@@ -66,7 +66,7 @@ The system combines gas sensors, environmental sensors, and IoT connectivity to 
  
 ---
  
-## 🏗️ System Architecture
+##  System Architecture
  
 ```
 ┌──────────────────────┐
@@ -91,7 +91,7 @@ The system combines gas sensors, environmental sensors, and IoT connectivity to 
  
 ---
  
-## 🔧 Hardware Requirements
+##  Hardware Requirements
  
 | Component | Purpose |
 |-----------|---------|
@@ -105,7 +105,7 @@ The system combines gas sensors, environmental sensors, and IoT connectivity to 
  
 ---
  
-## 💻 Software & Tech Stack
+##  Software & Tech Stack
  
 - **Microcontroller:** ESP32
 - **IDE:** Arduino IDE
@@ -120,7 +120,7 @@ The system combines gas sensors, environmental sensors, and IoT connectivity to 
  
 ---
  
-## 🔌 Circuit Connections
+##  Circuit Connections
  
 > ⚠️ **Update the pins below to match your own wiring.** Use **ADC1 pins (GPIO 32–39)** for analog sensors, since ADC2 pins do not work while Wi-Fi is active.
  
@@ -140,7 +140,7 @@ The system combines gas sensors, environmental sensors, and IoT connectivity to 
  
 ---
  
-## 🚀 Getting Started
+##  Getting Started
  
 ### 1. Clone the repository
  
@@ -171,7 +171,7 @@ const char* CLOUD_API_KEY = "YOUR_CLOUD_API_KEY";
 const char* ALERT_EMAIL   = "recipient@example.com";
 ```
  
-> 🔒 **Never commit real credentials.** Keep them in a separate `secrets.h` file and add it to `.gitignore`.
+>  **Never commit real credentials.** Keep them in a separate `secrets.h` file and add it to `.gitignore`.
  
 ### 4. Upload and run
  
@@ -182,7 +182,7 @@ const char* ALERT_EMAIL   = "recipient@example.com";
  
 ---
  
-## ⚠️ Alert Thresholds
+##  Alert Thresholds
  
 Thresholds are configurable and should be **calibrated for your sensors and environment**. Example defaults:
  
@@ -204,7 +204,7 @@ Thresholds are configurable and should be **calibrated for your sensors and envi
  
 ---
  
-## 🔄 Working Flow
+##  Working Flow
  
 1. **Sense:** Sensors collect environmental data.
 2. **Process:** ESP32 reads, filters, and converts the signals.
@@ -214,7 +214,7 @@ Thresholds are configurable and should be **calibrated for your sensors and envi
  
 ---
  
-## 🌍 Applications
+##  Applications
  
 - 🏠 **Smart Homes**: monitor indoor air and detect gas or smoke early
 - 🏭 **Industrial Safety Monitoring**: detect hazardous gas leaks in workplaces
